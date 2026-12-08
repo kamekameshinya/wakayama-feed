@@ -678,5 +678,25 @@
         "national_rate": 0.84
       }
     }
+  },
+  {
+    "year": 2026,
+    "week": 48,
+    "key": "2026-48",
+    "period": "2026年48週(11月23日～11月29日)",
+    "source": "https://id-info.jihs.go.jp/surveillance/idwr/provisional/2026/48/index.html",
+    "fetched_at": "2026-12-08T17:40:46+00:00",
+    "diseases": {
+      "インフルエンザ": {
+        "pref_cases": 535.0,
+        "pref_rate": 12.16,
+        "national_rate": 15.74
+      },
+      "COVID-19": {
+        "pref_cases": 19.0,
+        "pref_rate": 0.43,
+        "national_rate": 0.81
+      }
+    }
   }
 ]
